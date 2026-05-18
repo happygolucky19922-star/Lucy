@@ -1,0 +1,2 @@
+# Lucy
+AI platform
